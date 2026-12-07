@@ -1,11 +1,11 @@
 {
   "station": "Falmouth Docks",
-  "observed": 4.3,
-  "predicted": 4.24,
-  "surge": 0.06,
-  "time": "2026-12-07T02:15:15Z",
+  "observed": 1.74,
+  "predicted": 1.64,
+  "surge": 0.1,
+  "time": "2026-12-07T11:45:05Z",
   "datum": "m (Docks gauge · chart datum)",
   "source": "https://apfalmouth.port-log.net/live/Display.php",
-  "rows_today": 1,
+  "rows_today": 2,
   "file": "2026-12/2026-12-07.csv"
 }
